@@ -9,7 +9,7 @@
  *    a pre-filled message to REQUEST_EMAIL.
  */
 const FORM_ENDPOINT = '';
-const REQUEST_EMAIL = 'erik@mihcreativesolutions.com';
+const REQUEST_EMAIL = 'ejames@paisleypark.com';
 
 const form = document.getElementById('request-form');
 const statusEl = document.getElementById('form-status');

@@ -15,7 +15,7 @@ body { background: var(--canvas); }
 .ugc-header .logo-mark { height: 28px; width: auto; }
 
 .ugc-hero {
-  padding: var(--sp-xl) 0 var(--sp-section);
+  padding: var(--sp-xl) 0 var(--sp-lg);
 }
 
 .ugc-hero .container { max-width: 880px; }
@@ -24,7 +24,7 @@ body { background: var(--canvas); }
 
 .ugc-hero .lead { max-width: 640px; margin-bottom: var(--sp-xl); }
 
-.ugc-examples { padding: var(--sp-xxl) 0 var(--sp-section); }
+.ugc-examples { padding: var(--sp-xxl) 0 var(--sp-lg); }
 
 .ugc-video-grid {
   display: grid;
@@ -49,9 +49,14 @@ body { background: var(--canvas); }
 
 .ugc-included { padding: var(--sp-xl) 0 var(--sp-section); }
 
-.ugc-included h2 { margin: var(--sp-md) 0 var(--sp-xl); }
+.ugc-included h2 { margin: 0 0 var(--sp-xl); }
 
 .ugc-feature-grid { grid-template-columns: repeat(3, 1fr); }
+
+.ugc-process-close {
+  text-align: center;
+  margin-top: var(--sp-xxl);
+}
 
 .ugc-cta { padding: var(--sp-xl) 0 var(--sp-section); }
 

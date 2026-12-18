@@ -1,9 +1,9 @@
-// Seeks every video to a short offset into its first frame of real content as
-// soon as its metadata loads, so the paused/not-yet-playing frame the browser
-// shows natively isn't a black opening frame. No separate poster image is
-// used — the video's own rendered frame (which correctly respects
-// object-fit) is what's shown.
-document.querySelectorAll('video').forEach((video) => {
+// Most videos look fine from their true first frame. A couple of source
+// clips open on a black frame, though, so those are marked with
+// data-seek-start in the HTML and nudged forward here once their metadata
+// loads, so the paused/not-yet-playing frame the browser shows natively
+// isn't black. Everything else plays from time 0 untouched.
+document.querySelectorAll('video[data-seek-start]').forEach((video) => {
   const seekToContent = () => {
     const duration = video.duration || 0;
     const offset = Math.min(1.5, duration * 0.3 || 1.5);

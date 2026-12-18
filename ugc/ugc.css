@@ -33,6 +33,7 @@ body { background: var(--canvas); }
 }
 
 .ugc-video-card {
+  position: relative;
   border-radius: var(--r-lg);
   overflow: hidden;
   aspect-ratio: 9 / 16;

@@ -26,8 +26,6 @@ body { background: var(--canvas); }
 
 .ugc-examples { padding: var(--sp-xxl) 0 var(--sp-section); }
 
-.ugc-examples h2 { margin: var(--sp-md) 0 var(--sp-xl); }
-
 .ugc-video-grid {
   display: grid;
   grid-template-columns: repeat(5, 1fr);

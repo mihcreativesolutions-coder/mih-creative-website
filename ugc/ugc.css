@@ -15,7 +15,7 @@ body { background: var(--canvas); }
 .ugc-header .logo-mark { height: 28px; width: auto; }
 
 .ugc-hero {
-  padding: var(--sp-xxl) 0 var(--sp-section);
+  padding: var(--sp-xl) 0 var(--sp-section);
 }
 
 .ugc-hero .container { max-width: 880px; }
@@ -24,7 +24,7 @@ body { background: var(--canvas); }
 
 .ugc-hero .lead { max-width: 640px; margin-bottom: var(--sp-xl); }
 
-.ugc-examples { padding: var(--sp-xl) 0 var(--sp-section); }
+.ugc-examples { padding: var(--sp-xxl) 0 var(--sp-section); }
 
 .ugc-examples h2 { margin: var(--sp-md) 0 var(--sp-xl); }
 
@@ -82,7 +82,7 @@ body { background: var(--canvas); }
   .container { padding: 0 var(--sp-lg); }
   section { padding: 48px 0; }
 
-  .ugc-hero { padding-top: var(--sp-xl); }
+  .ugc-examples { padding-top: var(--sp-xl); }
   .display-xl { font-size: 36px; letter-spacing: -1px; }
   .display-md { font-size: 28px; letter-spacing: -0.5px; }
 

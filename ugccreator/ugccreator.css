@@ -20,6 +20,33 @@ body { background: var(--canvas); }
 
 .uc-hero .container { max-width: 880px; }
 
+.uc-hero-byline {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-md);
+  margin-bottom: var(--sp-lg);
+}
+
+.uc-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 999px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.uc-hero-byline .caption-uppercase { margin-bottom: 2px; }
+
+.uc-handle {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.uc-handle:hover { color: var(--brand-ochre); }
+
 .uc-hero h1 { margin: var(--sp-md) 0 var(--sp-lg); }
 
 .uc-hero .lead { max-width: 640px; margin-bottom: var(--sp-xl); }

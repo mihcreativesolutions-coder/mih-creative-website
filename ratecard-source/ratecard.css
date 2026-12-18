@@ -65,20 +65,34 @@ h1, h2, h3 {
   color: var(--body-strong);
 }
 
+.rc-byline {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.rc-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 999px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
 .rc-eyebrow {
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 1px;
   text-transform: uppercase;
   color: var(--brand-ochre);
-  margin-bottom: 8px;
+  margin-bottom: 6px;
   display: block;
 }
 
 .rc-title {
   font-size: 34px;
   letter-spacing: -1px;
-  margin-bottom: 10px;
 }
 
 .rc-subtitle {

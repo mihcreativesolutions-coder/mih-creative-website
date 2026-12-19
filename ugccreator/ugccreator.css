@@ -64,14 +64,6 @@ body { background: var(--canvas); }
 
 .uc-examples h2 { margin: var(--sp-md) 0 0; }
 
-.uc-background { padding: var(--sp-xl) 0 var(--sp-section); }
-
-.uc-background .container { max-width: 880px; }
-
-.uc-background h2 { margin: var(--sp-md) 0 var(--sp-lg); }
-
-.uc-background .lead { max-width: 680px; }
-
 .uc-pillars { padding: var(--sp-section) 0; }
 
 .uc-pillars h2 { max-width: 760px; margin: var(--sp-md) 0 var(--sp-xl); }

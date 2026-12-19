@@ -24,6 +24,14 @@ body { background: var(--canvas); }
 
 .ugc-hero .lead { max-width: 640px; margin-bottom: var(--sp-xl); }
 
+.ugc-background { padding: var(--sp-lg) 0 var(--sp-xl); }
+
+.ugc-background .container { max-width: 880px; }
+
+.ugc-background h2 { margin: var(--sp-md) 0 var(--sp-lg); }
+
+.ugc-background .lead { max-width: 680px; }
+
 .ugc-examples { padding: var(--sp-xxl) 0 var(--sp-lg); }
 
 .ugc-video-grid {
